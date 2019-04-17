@@ -3,8 +3,8 @@
 * Meguro.dev
 https://meguro-dev.slack.com/
 
-*Weeyble
+* Weeyble
 https://weeyble.slack.com/
 
-*hongo-nlp
+* hongo-nlp
 https://hongo-nlp.slack.com/
