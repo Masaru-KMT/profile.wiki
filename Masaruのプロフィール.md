@@ -1,0 +1,9 @@
+# 主な参加中のSlack
+* Meguro.dev
+https://meguro-dev.slack.com/
+
+*Weeyble
+https://weeyble.slack.com/
+
+*hongo-nlp
+https://hongo-nlp.slack.com/
