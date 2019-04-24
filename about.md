@@ -8,3 +8,7 @@ https://weeyble.slack.com/
 
 * hongo-nlp
 https://hongo-nlp.slack.com/
+
+* kaggler-ja
+https://kaggler-ja.slack.com/
+
