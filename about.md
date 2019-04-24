@@ -6,6 +6,9 @@ https://meguro-dev.slack.com/
 * Weeyble
 https://weeyble.slack.com/
 
+* Tokyo.R
+https://r-wakalang.slack.com/
+
 * hongo-nlp
 https://hongo-nlp.slack.com/
 
