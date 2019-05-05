@@ -3,6 +3,9 @@
 * Meguro.dev
 https://meguro-dev.slack.com/
 
+* TensorFlow User Group
+https://tfug.slack.com/
+
 * Weeyble
 https://weeyble.slack.com/
 
