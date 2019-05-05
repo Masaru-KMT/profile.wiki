@@ -15,6 +15,9 @@ https://r-wakalang.slack.com/
 * hongo-nlp
 https://hongo-nlp.slack.com/
 
+* JDMCカンファレンス2019
+https://jdmc2019.slack.com/
+
 * kaggler-ja
 https://kaggler-ja.slack.com/
 
