@@ -3,6 +3,9 @@
 * Meguro.dev
 https://meguro-dev.slack.com/
 
+*gcpug
+https://gcpug.slack.com/
+
 * TensorFlow User Group
 https://tfug.slack.com/
 
