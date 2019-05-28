@@ -24,3 +24,5 @@ https://jdmc2019.slack.com/
 * kaggler-ja
 https://kaggler-ja.slack.com/
 
+* Firebase Japan User Group
+https://firebase-jp.slack.com/
