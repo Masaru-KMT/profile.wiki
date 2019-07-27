@@ -1,6 +1,7 @@
 # 主な参加中のSlack/facebook Group
 
 * JMRX (Japan Marketing Research Excellence)
+
 https://ja-jp.facebook.com/JMRX2010/
 
 * Tokyo.R
