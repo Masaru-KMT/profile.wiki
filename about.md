@@ -3,6 +3,9 @@
 * JMRX (Japan Marketing Research Excellence)
 https://ja-jp.facebook.com/JMRX2010/
 
+* 品川産業支援交流施設SHIP
+https://www.facebook.com/groups/168000377144013/
+
 * Tokyo.R
 https://r-wakalang.slack.com/
 
