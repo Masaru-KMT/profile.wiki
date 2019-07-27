@@ -1,4 +1,10 @@
-# 主な参加中のSlack
+# 主な参加中のSlack/facebook Group
+
+* JMRX (Japan Marketing Research Excellence)
+https://ja-jp.facebook.com/JMRX2010/
+
+* Tokyo.R
+https://r-wakalang.slack.com/
 
 * Meguro.dev
 https://meguro-dev.slack.com/
@@ -11,9 +17,6 @@ https://tfug.slack.com/
 
 * Weeyble
 https://weeyble.slack.com/
-
-* Tokyo.R
-https://r-wakalang.slack.com/
 
 * hongo-nlp
 https://hongo-nlp.slack.com/
