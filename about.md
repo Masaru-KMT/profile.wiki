@@ -32,3 +32,6 @@ https://kaggler-ja.slack.com/
 
 * Firebase Japan User Group
 https://firebase-jp.slack.com/
+
+* Blog
+http://can.ne.jp/
